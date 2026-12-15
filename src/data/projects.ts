@@ -45,6 +45,46 @@ const P = "/assets/projects";
 
 export const projects: Project[] = [
   {
+    id: "alive",
+    name: "Alive",
+    category: "webdev",
+    tags: ["Next.js", "Go", "PostgreSQL", "Tailwind CSS", "PWA", "UI/UX"],
+    description:
+      "A check-in app for people who live alone. Tap one button every day or two. Miss it, and the people you picked get an email.",
+    cover: `${P}/alive/cover.png`,
+    summary:
+      "A check-in app for people who live alone. Miss your check-in and the people you picked get an email.",
+    images: [
+      `${P}/alive/cover.png`,
+      `${P}/alive/statuses.webp`,
+      `${P}/alive/two-systems.webp`,
+      `${P}/alive/reminders.webp`,
+      `${P}/alive/app-tabs.webp`,
+      `${P}/alive/front-door.webp`,
+    ],
+    aspect: "landscape",
+    featured: true,
+    role: "Product design + full-stack",
+    stack: ["Next.js 16", "Go", "PostgreSQL", "Tailwind v4"],
+    stackTable: [
+      ["Web app", "Next.js 16 (App Router), React 19, TypeScript, Tailwind v4. Installable PWA"],
+      ["API", "Go REST API, PostgreSQL"],
+      ["Check-in timer", "Runs in the Go API, checks every 30 seconds"],
+      ["Sign-in", "Email code + password, or Google"],
+      ["Reminders", "Email (Resend) + web push"],
+      ["Hosting", "Railway, Cloudflare DNS"],
+    ],
+    liveUrl: "https://alive-check.app",
+    story: {
+      problem:
+        "When I was living alone, far from my family, I sometimes thought: if I die here, how many days before someone notices?",
+      built:
+        "One \"I'm OK\" button on a timer that runs on the server, not your phone. Miss it and you get three reminders before your contacts get an email. The landing page is loud, the app is calm, and it never shows \"All good\" when it isn't sure.",
+      result:
+        "In early access, free at alive-check.app. Alerts go out by email only for now, and the site says so.",
+    },
+  },
+  {
     id: "lottery-backoffice",
     name: "Lottery Back Office",
     category: "uiux",

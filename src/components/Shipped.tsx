@@ -95,7 +95,7 @@ export function Shipped() {
             aria-hidden="true"
             className="size-1.5 rounded-full bg-[var(--color-status-success)]"
           />
-          1 product live
+          2 products live
         </span>
       </header>
 

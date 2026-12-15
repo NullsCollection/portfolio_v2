@@ -10,6 +10,13 @@
  * Search "TODO:" for parts that need Raffy's own voice.
  */
 export const PROJECT_KNOWLEDGE: Partial<Record<string, string>> = {
+  alive: `Alive (alive-check.app) is a personal check-in app for people who live alone, designed and built solo by Raffy: landing page, web app and Go backend.
+Why he built it: when he was living alone in an apartment, far from his family, he sometimes thought "if I die here, how many days before someone notices?"
+How it works: you add up to 10 contacts and pick how often to check in (every 24, 48 or 72 hours, or a custom 6 hours to 7 days). You tap one "I'm OK" button before the deadline. Miss it and you get up to three reminders: about 2 hours before the deadline, at the deadline, and 30 minutes before the grace period ends. Only then do your contacts get an email asking them to check on you. Contacts don't need an account.
+Design decisions: two separate design systems on purpose. The landing page is loud (thick borders, bright colours) to get attention, the app is calm because people may open it when they're worried. The main screen has six statuses and the button colour follows the deadline. The big rule is never to show a false "All good": if the app can't confirm your status, it says so.
+The stack: Next.js 16, React 19 and Tailwind v4 for the web app (an installable PWA with push reminders), a Go API with PostgreSQL, Resend for email, hosted on Railway. The code is private.
+Status: early access, free. Alerts are email only. There are no SMS alerts and no phone calls. It is not an emergency service and delivery is not guaranteed, so never claim either, and never invent user numbers.`,
+
   "lottery-backoffice": `A UI/UX overhaul and front-end build of the admin back office behind a Thailand-based lottery platform, done at work. Raffy redesigned all 69 screens as one calm design system — 13 neutral colours doing most of the work, one brand accent only where you should click or look, no shadows (just borders and background steps) — and every screen was checked in four themes: two client brands, each in light and dark. He prototyped page by page, each screen reviewed and approved before the next, then built the front end on MUI with ten component families mapped one-to-one to MUI components.
 The app covers games, rounds, results, limits, players, permissions and billing. It is Thai-first with English, uses CASL for role permissions, and MUI X DataGrid Pro for the big ticket tables.
 It is a private internal tool under the client's terms: never name the client or brand, and there is no public link. If asked to see it, point to the case study on the site.`,
