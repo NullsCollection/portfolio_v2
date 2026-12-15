@@ -76,6 +76,21 @@ Other: UI/UX Design, Responsive Web Design, Print Design, Social Media Systems
 
 ## OPEN SOURCE
 
+uitest: https://github.com/NullsCollection/uitest (MIT)
+- An MCP server that lets an AI coding agent test a web app while it builds it. It starts the
+  app, logs in, checks pages on desktop and mobile, clicks through flows, then sends back a
+  short text report instead of the whole page.
+- It uses a real Chromium browser in the background, so no browser window has to be open.
+- Up to 30x fewer tokens than Playwright MCP, as measured by Raffy.
+- Finds console errors, failed requests, hydration errors, accessibility and layout problems.
+  It can also compare screenshots and save a run as a normal Playwright test.
+- Works with Next.js, Vite and static HTML, and with MCP clients like Claude Code, Cursor and
+  VS Code. Built with TypeScript, Playwright and axe-core.
+- Install in Claude Code: claude mcp add -s user uitest -- npx -y uitest-mcp (needs Node 22+)
+- The GitHub repo is github.com/NullsCollection/uitest. Only the npm package is called
+  uitest-mcp, so never put "uitest-mcp" in a GitHub link.
+- First public release: 0.1.0, December 2026.
+
 memdb — https://github.com/NullsCollection/agent-recall-memory (MIT)
 - Long-term memory for coding agents. It indexes past Claude Code sessions into a local
   SQLite store, so "how did we solve this before?" has an answer — even when the answer
@@ -133,6 +148,16 @@ Q: What's OneClickPost?
 A: It's Raffy's own SaaS product — a social media automation app that lets
    users publish to Facebook, Instagram, LinkedIn, and X simultaneously.
    He built and maintains the entire thing himself.
+
+Q: What's Alive?
+A: Raffy's check-in app for people who live alone. You tap one button every day or two, and
+   if you miss it, the people you picked get an email. He designed and built all of it.
+   It's free and in early access at alive-check.app.
+
+Q: What's uitest?
+A: Raffy's open-source tool that lets AI coding agents test a web app while they build it,
+   with up to 30x fewer tokens than Playwright MCP. MIT licensed, on GitHub at
+   NullsCollection/uitest.
 
 Q: What's memdb?
 A: Raffy's open-source tool that gives coding agents long-term memory — it indexes

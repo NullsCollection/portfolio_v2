@@ -14,6 +14,21 @@ export interface OpenSourceRepo {
 
 export const openSource: OpenSourceRepo[] = [
   {
+    id: "uitest",
+    name: "uitest",
+    licence: "MIT",
+    repoUrl: "https://github.com/NullsCollection/uitest",
+    pitch:
+      "Lets your AI test the UI while it builds it, with no browser window to open. It starts your app, logs in, checks pages on desktop and mobile, clicks through flows, then sends back a short text report instead of the whole page.",
+    install: ["claude mcp add -s user uitest -- npx -y uitest-mcp"],
+    spec: [
+      ["Built with", "TypeScript, Playwright, axe-core"],
+      ["Token use", "Up to 30× fewer than Playwright MCP"],
+      ["Works with", "Next.js, Vite, static HTML. Claude Code, Cursor, VS Code"],
+      ["Tested", "270+ tests, CI on Linux, macOS and Windows"],
+    ],
+  },
+  {
     id: "memdb",
     name: "memdb",
     licence: "MIT",

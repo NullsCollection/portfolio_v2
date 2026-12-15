@@ -19,6 +19,22 @@ export interface ShippedItem {
 
 export const shipped: ShippedItem[] = [
   {
+    date: "2026-12",
+    name: "Alive",
+    blurb: "Check-in app for people who live alone",
+    href: "/projects/alive",
+    image: {
+      src: "/assets/projects/alive/cover.png",
+      alt: "Alive check-in screen on two phones, one checked in and one overdue",
+    },
+  },
+  {
+    date: "2026-12",
+    name: "uitest",
+    blurb: "Open-source UI testing for AI agents",
+    href: "#source",
+  },
+  {
     date: "2026-10",
     name: "Lottery Back Office",
     blurb: "UI/UX overhaul and front end, 69 screens",

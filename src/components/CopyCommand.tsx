@@ -33,7 +33,13 @@ export function CopyCommand({ lines }: { lines: string[] }) {
 
   return (
     <div className="flex items-start gap-3 overflow-hidden rounded-[7px] border border-[var(--color-border-subtle)] bg-[var(--color-bg-input)] py-[11px] pl-[15px] pr-3">
-      <code className="min-w-0 flex-1 overflow-x-auto whitespace-pre font-mono text-[12.5px] leading-[1.7] text-[var(--color-text-accent)] [scrollbar-width:none]">
+      {/* Focusable so keyboard users can scroll a long command. */}
+      <code
+        tabIndex={0}
+        role="region"
+        aria-label="Install command"
+        className="min-w-0 flex-1 overflow-x-auto whitespace-pre rounded-[3px] font-mono text-[12.5px] leading-[1.7] text-[var(--color-text-accent)] [scrollbar-width:none] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]"
+      >
         {lines.join("\n")}
       </code>
       <button
